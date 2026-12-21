@@ -2,3 +2,12 @@
 tools/serve.mjs.log
 node_modules/
 .wrangler/
+video/audio/
+video/frames/
+video/out/
+video/clips/
+video/shots/
+video/_check/
+video/_rec_*/
+video/**/__pycache__/
+submission/

@@ -1,0 +1,76 @@
+{
+  "voice": "Aoede",
+  "footer": "Weekfit · Cosmo Hacks 2026 · College/University division · weekfit-168.pages.dev · github.com/Hoya1203/weekfit",
+  "scenes": [
+    {
+      "id": "s1",
+      "kicker": "COSMO HACKS 2026 · COLLEGE/UNIVERSITY DIVISION",
+      "title": "Weekfit — find the timetable that fits your week",
+      "caption": "A timetable planner for students · every conflict-free combination, ranked by your priorities",
+      "image": "shots/s1-hero.png",
+      "zoom": "in",
+      "text": "College, University division. This is Weekfit — a timetable planner that finds the week that fits your life. Registration hands you a pile of sections, and Weekfit searches every combination for you."
+    },
+    {
+      "id": "s2",
+      "kicker": "01 · THE PROBLEM",
+      "title": "Five courses, 22 sections, 1,500 ways to arrange them",
+      "caption": "Sample term: Spring 2027 · 5 courses · 22 sections · 1,500 raw combinations",
+      "image": "shots/s2-term.png",
+      "zoom": "out",
+      "text": "Here is a typical term: five courses, twenty-two sections, and fifteen hundred ways to combine them — before a single time conflict is checked. Most students sample one or two by hand, and end up with an 8 a.m. class, or hours of dead time. That is the puzzle Weekfit was built for."
+    },
+    {
+      "id": "s3",
+      "kicker": "02 · THE SOLVER",
+      "title": "1,500 combinations → 454 conflict-free weeks, in milliseconds",
+      "caption": "Depth-first search · per-day occupancy check · a clash is rejected before descending",
+      "image": "shots/s3-solver.png",
+      "zoom": "in",
+      "text": "Weekfit does the searching. A depth-first search keeps a calendar of occupied time for every day, and rejects a clashing section before it goes deeper. Fifteen hundred combinations collapse to four hundred and fifty-four conflict-free plans, in milliseconds. No conflicts, nothing missed."
+    },
+    {
+      "id": "s4",
+      "kicker": "03 · YOUR PRIORITIES",
+      "title": "Drag a slider — the ranking re-scores instantly",
+      "caption": "All weight on “fewer days on campus” → a 100-fit, two-day week",
+      "clip": "clips/s4-weights.webm",
+      "text": "Every plan is then scored on what you actually care about: fewer days on campus, less dead time between classes, a later start, an earlier finish, and backup sections. Drag a slider, and the ranking changes instantly. Put everything on fewer days, and the best week drops to just two days."
+    },
+    {
+      "id": "s5",
+      "kicker": "04 · THE WEEK ITSELF",
+      "title": "Blocks, gaps, lunch breaks, a free Friday — and the why",
+      "caption": "Fit breakdown bars · backup swaps within 8 points · lunch window 11:30–13:30",
+      "image": "shots/s5-week.png",
+      "zoom": "out",
+      "text": "The winner is drawn as your week: course blocks, the gaps between them, lunch breaks kept inside the eleven-thirty to one-thirty window, and a hatched free day. Bars explain the fit score, and the backup count tells you how many single-section swaps still give a plan this good, if a section fills up before registration."
+    },
+    {
+      "id": "s6",
+      "kicker": "05 · WHEN NOTHING FITS",
+      "title": "No plan? One tap shows the way out",
+      "caption": "Pin ECON 101 L01 + no class before 11:00 → 0 plans · Unlock this section or drop the course",
+      "clip": "clips/s6-infeasible.webm",
+      "text": "Set hard rules, like no class before eleven, or keeping Friday free. Pin a section you refuse to lose. And when those rules cannot be met, Weekfit does not just say no: it probes your rules and shows one-tap fixes, each with the number of plans it unlocks. Unlock this section, allow Friday, or drop this course."
+    },
+    {
+      "id": "s7",
+      "kicker": "06 · USE IT FOR REAL",
+      "title": "Paste your sections · export .ics · share the whole term",
+      "caption": "One line per section (MW / TR / MWF, 24h or am/pm) · RFC 5545 calendar · #s= link · client-side only",
+      "image": "shots/s7-add.png",
+      "zoom": "in",
+      "text": "Add your own courses by pasting a section list; lines it cannot read come back with their line number. Export the chosen plan as an I C S calendar file, or copy a link that carries the whole term. Everything runs in your browser — no account, no server, and your timetable never leaves this tab."
+    },
+    {
+      "id": "s8",
+      "kicker": "07 · UNDER THE HOOD",
+      "title": "39 unit tests · 60 browser checks · zero dependencies",
+      "caption": "Live: weekfit-168.pages.dev · Code: github.com/Hoya1203/weekfit · MIT licence",
+      "image": "shots/s8-tests.png",
+      "zoom": "out",
+      "text": "Under the hood it is plain JavaScript with no dependencies: thirty-nine unit tests, and sixty browser checks against the live site. Weekfit is live and open source. Find the timetable that fits your week. Thank you for watching."
+    }
+  ]
+}

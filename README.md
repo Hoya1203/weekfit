@@ -1,8 +1,8 @@
 # Weekfit — every timetable that fits your week, ranked
 
 **Live app:** https://weekfit-168.pages.dev
-**Demo video:** _(YouTube link added below)_
-**Devpost submission:** _(Devpost link added below)_
+**Demo video:** https://youtu.be/Qn6a_fFaNKc (2:14, English narration, unlisted)
+**Devpost submission:** https://devpost.com/software/weekfit-find-the-timetable-that-fits-your-week (submitted 2026-12-21)
 **Hackathon:** [Cosmo Hacks 2026](https://cosmohacks.devpost.com/) · Theme: *Tech for Student & Community Life* · Division: College/University · Dec 19, 2026 – Jan 18, 2027
 
 ![Weekfit — the solver view: 454 conflict-free plans, top plan opens on the week grid](docs/screenshots/02-plan.png)
@@ -157,6 +157,7 @@ e2e/e2e.py                 Playwright end-to-end suite + screenshot capture
 tools/serve.mjs            tiny static server for local development
 docs/screenshots/          README / Devpost screenshots from the live app
 docs/DEVPOST.md            Devpost story, built-with tags, submission record
+video/                     demo video pipeline: scenes.json, TTS, live clips, plates, build_video.py
 ```
 
 ## Privacy
